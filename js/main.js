@@ -21,7 +21,9 @@
   const half = c => { const n = c.children.length / 2; return c.children[n].offsetLeft - c.children[0].offsetLeft; };
   const jump = (c, d) => { c.style.scrollSnapType = 'none'; c.scrollLeft += d; c.style.scrollSnapType = ''; };
   const norm = c => { const w = half(c); if (c.scrollLeft >= w) jump(c, -w); else if (c.scrollLeft <= 0) jump(c, w); };
-  const step = (c, d) => { norm(c); const g = parseFloat(getComputedStyle(c).columnGap) || 16; c.scrollBy({ left: d * (c.firstElementChild.offsetWidth + g), behavior: 'smooth' }); };
+  const step = (c, d) => { norm(c); const k = [...c.children], pos = x => x.offsetLeft - k[0].offsetLeft;
+    const t = d > 0 ? k.find(x => pos(x) > c.scrollLeft + 2) : [...k].reverse().find(x => pos(x) < c.scrollLeft - 2);
+    if (t) c.scrollTo({ left: pos(t), behavior: 'smooth' }); };
   $('.arrows').forEach(a => { const c = document.getElementById(a.dataset.for), [p, n] = $('button', a);
     p.onclick = () => step(c, -1);
     n.onclick = () => step(c, 1); });

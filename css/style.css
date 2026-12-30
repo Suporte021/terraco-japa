@@ -119,7 +119,7 @@ footer h4{font:500 .75rem var(--sans);letter-spacing:.2em;text-transform:upperca
 nav{position:fixed;inset:0;background:var(--preto);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}nav.open{opacity:1;visibility:visible}
 nav ul{flex-direction:column;gap:1.4rem}nav a{font-family:var(--serif);font-size:1.9rem;text-transform:none;letter-spacing:0}
 nav .btn{font:400 .85rem var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:.8rem 1.6rem}
-.hero{padding-bottom:2.5rem}.hero .lg.big{top:7.5rem;right:var(--pad);transform:none;width:6.5rem;height:6.5rem}
+.hero{padding-bottom:2.5rem}.hero .lg.big{top:1.2rem;right:var(--pad);transform:none;width:5rem;height:5rem}
 .donos{display:block;padding:0}.donos .bg{position:relative;height:17rem;background:var(--f-donos) 50% 40%/cover no-repeat}.donos::after{display:none}.donos-txt{padding:2rem var(--pad) 2.6rem;max-width:none}
 .about,.contato{grid-template-columns:1fr}.about .art{max-width:26rem;margin-bottom:1rem}
 .pillars{grid-template-columns:1fr;gap:1rem}

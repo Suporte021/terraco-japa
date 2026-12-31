@@ -26,7 +26,7 @@ MAX_WIDTH = {
     "espaco.jpg": 1100,
 }
 DEFAULT_MAX_WIDTH = 1000
-WEBP_QUALITY = 78
+WEBP_QUALITY = 86
 
 
 def fit_width(im: Image.Image, max_width: int) -> Image.Image:

@@ -22,6 +22,8 @@ scripts/otimizar-fotos.py
 
 O `index.html` precisa ficar junto de `css/`, `js/` e `img/`. Por isso tudo isso está dentro de `public/`.
 
+O arquivo `netlify.toml` diz ao Netlify para publicar essa mesma pasta. Assim a prévia do Netlify continua abrindo na página inicial.
+
 ## Ver no computador
 
 ```
@@ -53,7 +55,7 @@ Não apague o serviço antigo antes de o novo estar funcionando.
 2. No painel do Render, clique em **New > Static Site** e conecte o mesmo repositório.
 3. Dê um nome, por exemplo `terraco-japa-site`, e escolha a mesma branch usada hoje.
 4. Em **Build Command**, deixe em branco ou use `echo "site pronto"`, se o campo for obrigatório. Se o Render tentar instalar as bibliotecas Python por causa do `requirements.txt`, defina a variável `SKIP_INSTALL_DEPS` como `true`.
-5. Em **Publish Directory**, coloque `public`.
+5. Em **Publish Directory**, coloque `public`. Essa é a pasta que tem o `index.html`.
 6. Clique em **Deploy Static Site** e abra o novo endereço.
 7. Confira as fotos, o delivery, o WhatsApp e o visual no celular. O site estático novo terá outro endereço `onrender.com`. Atualize as tags Open Graph em `public/index.html` (`og:url` e `og:image`) com o endereço novo e troque os links antigos no Instagram, WhatsApp e Google.
 8. Só depois de tudo funcionar, suspenda o serviço antigo em **Settings > Suspend**. Apague-o apenas quando tiver certeza. A exclusão não pode ser desfeita.

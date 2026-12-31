@@ -1,0 +1,3 @@
+# O site publicado fica em public/. Sem isso, o Netlify procura o index.html na raiz e a página some.
+[build]
+  publish = "public"

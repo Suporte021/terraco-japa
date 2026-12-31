@@ -37,10 +37,9 @@ nav a:not(.btn):hover::after{transform:scaleX(1)}nav .btn{padding:.55rem 1.1rem}
 .ph.foto::after{content:"";position:absolute;inset:auto 0 0;height:35%;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent);z-index:2}
 .ph.foto img{object-fit:cover;object-position:50% 50%;transition:transform 1.2s var(--ease)}
 .zoom:hover .ph.foto img{transform:scale(1.08)}
-.ph.fit img.ph-fill{inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(20px) brightness(.5)}
-.ph.fit img:not(.ph-fill){object-fit:contain;z-index:1;filter:contrast(1.05) saturate(1.08);transition:transform 1.2s var(--ease)}
-.ph.fit::after{content:"";position:absolute;inset:0;z-index:2;background:var(--vig),var(--grain);background-blend-mode:normal,overlay;pointer-events:none}
-.zoom:hover .ph.fit img:not(.ph-fill){transform:scale(1.05)}
+.ph.fit img.ph-fill{inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(18px) brightness(.72)}
+.ph.fit img:not(.ph-fill){object-fit:contain;z-index:1;transition:transform 1.2s var(--ease)}
+.zoom:hover .ph.fit img:not(.ph-fill){transform:scale(1.04)}
 /* hero */
 .hero{min-height:88svh;position:relative;display:grid;align-items:end;padding:7rem var(--pad) 3.5rem;overflow:hidden;background:#120a0c}
 .hero .bg{position:absolute;inset:-8% 0;will-change:transform}
@@ -93,7 +92,7 @@ nav a:not(.btn):hover::after{transform:scaleX(1)}nav .btn{padding:.55rem 1.1rem}
 .chips{display:flex;gap:.6rem;flex-wrap:wrap}
 .chips button{background:none;border:1px solid rgba(180,154,105,.5);color:var(--off);padding:.5rem 1.1rem;font:inherit;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .4s,color .4s}
 .chips button[aria-pressed=true],.chips button:hover{background:var(--ouro);color:var(--preto)}
-.gal-grid{columns:2;column-gap:.7rem}
+.gal-grid{columns:4;column-gap:.7rem}
 .gal-grid>div{break-inside:avoid;margin-bottom:.7rem;overflow:hidden;border-radius:.35rem;animation:in .8s var(--ease) both}
 .gal-grid .ph{height:auto;min-height:0;width:100%;aspect-ratio:var(--ar,1)}
 .hide{display:none}
@@ -151,4 +150,5 @@ nav .btn{font:400 .85rem var(--sans);letter-spacing:.14em;text-transform:upperca
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}.rv,.hero .in{opacity:1;transform:none}}
 
-@media (min-width:900px){.gal-grid{columns:2;column-gap:1rem}.gal-grid>div{margin-bottom:1rem}}
+@media (min-width:641px) and (max-width:1100px){.gal-grid{columns:3}}
+@media (min-width:1101px){.gal-grid{columns:4}}

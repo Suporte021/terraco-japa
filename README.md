@@ -82,4 +82,4 @@ Ainda não há rua, número, bairro nem horário confirmados. No `public/index.h
 
 ## Links oficiais
 
-Instagram: https://www.instagram.com/terracojapa/ · WhatsApp: https://wa.me/5574999350925 · Delivery: https://instadelivery.com.br/terracojapa · Como chegar: https://www.google.com/maps/search/?api=1&query=Terra%C3%A7o+Japa+Morro+do+Chap%C3%A9u+Bahia
+Site: https://terraco-japa-site.onrender.com · Instagram: https://www.instagram.com/terracojapa/ · WhatsApp: https://wa.me/5574999350925 · Delivery: https://instadelivery.com.br/terracojapa · Como chegar: https://www.google.com/maps/search/?api=1&query=Terra%C3%A7o+Japa+Morro+do+Chap%C3%A9u+Bahia
